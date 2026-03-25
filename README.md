@@ -1,4 +1,5 @@
 # 💫 About Me:
+## 👋 Hey, I'm Atahar
 I'm a CS student from International Islamic University of Chittagong. <br>I’m a future AI engineer and system builder focused on turning ideas into real, high-impact products.<br><br>Currently, I’m:<br>- Building gamified productivity systems and PWAs to eliminate procrastination<br>- Developing structured roadmaps for mastering AI, software engineering, and competitive programming<br>- Working on projects that combine technology, psychology, and design<br><br>My long-term mission:<br>→ Get into top-tier tech (OpenAI / Google / Anthropic / NVIDIA)<br>→ Build a powerful AI startup from Bangladesh<br>→ Create systems that upgrade human performance<br><br>Tech I use:<br>- HTML, CSS, JavaScript<br>- Git & GitHub<br>- AI tools & automation workflows<br><br>I don’t just learn — I build, test, and iterate.
 
 
